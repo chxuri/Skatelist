@@ -9,6 +9,12 @@
     src: url("/frontend/assets/Instrument_Sans/InstrumentSans-VariableFont_wdth,wght.ttf") format("truetype");
 }
 
+.nav-logo {
+    margin-top: 20px;
+    margin-left: 5px;
+    height: 55px;
+}
+
 :root {
     --background: #141414;
     --cyanbutton: #cafde7;
@@ -25,6 +31,7 @@
     font-size: 17px;
     margin-left: 10px;
     margin-right: 10px;
+    margin-top: 10px;
 }
 
 
@@ -46,14 +53,6 @@
     border-radius: 5px;
 }
 
-.hero {
-    display: flex;
-    justify-content: space-between;
-    margin: 50px 30px;
-    align-items: center;
-    height: 65vh;
-    gap: 50px;
-}
 
 .title {
     font-size: 55px;
@@ -68,29 +67,6 @@
     font-size: 19px;
 }
 
-#musicSearch {
-    display: flex;
-    font-size: 19px;
-    text-align: left;
-    max-width: 520px;
-    margin-top: 18px;
-    margin-left: 0;
-    padding-top: 16px;
-    padding-bottom: 16px;
-}
-.hero > .left {
-    width: 40vw;
-    margin: 40px;
-}
-
-.hero > .right {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    width: 40vw;
-    gap: 15px;
-    justify-content: flex-start;
-}
 
 .gray-block {
     text-align: center;
@@ -102,6 +78,9 @@
     max-width: 500px;
 }
 
-#topHits {
-    max-height: 50px;
+.gray-rectangle {
+    min-width: 400px;
+    padding: 100px;
+    color: var(--lightgray);
+    background-color: var(--bluegray);
 }

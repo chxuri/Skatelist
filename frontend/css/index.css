@@ -1,0 +1,51 @@
+.hero {
+    display: flex;
+    justify-content: space-between;
+    margin: 65px 30px;
+    align-items: center;
+    height: 65vh;
+    gap: 50px;
+}
+
+
+#musicSearch {
+    display: flex;
+    font-size: 19px;
+    text-align: left;
+    max-width: 520px;
+    margin-top: 18px;
+    margin-left: 0;
+    padding-top: 16px;
+    padding-bottom: 16px;
+}
+
+.hero > .left {
+    width: 40vw;
+    margin: 40px;
+}
+
+.hero > .right {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 40vw;
+    gap: 15px;
+    justify-content: flex-start;
+}
+
+
+#topHits {
+    max-height: 50px;
+}
+
+#featureSection {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 210px;
+}
+
+#features {
+    display: flex;
+    gap: 30px;
+}
