@@ -36,6 +36,9 @@
 
 #topHits {
     max-height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 #featureSection {
@@ -51,30 +54,71 @@
     font-size: 19px;
     display: flex;
     align-items: center;
+    
 }
+
 #features {
     display: flex;
     gap: 40px;
+    width: 90vw;
+    justify-content: center;
 }
 
-#featureDescriptions {
-    display: flex;
-    gap: 280px;
-    width: 100%;
-    justify-content: center;
-    margin-bottom: 200px;
+
+.feature {
+    min-width: 0;
+    max-width: 400px;
+    height: 400px;
 }
+
+.featurePair {
+    width: 400px;
+    max-height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    gap: 10px;
+    flex: 1;
+}
+
+
 
 #skaterHighlight {
+    width: 90vw;
+    margin-top: 250px;
     display: flex;
     flex-direction: column;
     align-items: center;
+    margin-bottom: 200px;
 }
 
-#topRow, #bottomRow {
+#highlightTitle {
     display: flex;
+    align-items: center;
+    font-size: 19px;
+    margin-bottom: 38px;
 }
 
-#topRow {
-    gap: 100px;
+#rows {
+    display: flex;
+    width: 90vw;
+    justify-content: center;
+    flex-wrap: wrap;
 }
+
+#rows {
+    /* make responsive gap? */
+    gap: 100px;
+    overflow: auto;
+}
+
+.highlight {
+    min-width: 150px;
+    /* max-width: 400px; */
+    /* width: 400px; */
+    height: 100px;
+    flex: 1 1 320px;
+
+}
+
