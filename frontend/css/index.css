@@ -42,10 +42,39 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    margin-top: 210px;
+    margin-top: 250px;
+    gap: 18px;
 }
 
+#featureTitle {
+    margin-bottom: 20px;
+    font-size: 19px;
+    display: flex;
+    align-items: center;
+}
 #features {
     display: flex;
-    gap: 30px;
+    gap: 40px;
+}
+
+#featureDescriptions {
+    display: flex;
+    gap: 280px;
+    width: 100%;
+    justify-content: center;
+    margin-bottom: 200px;
+}
+
+#skaterHighlight {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#topRow, #bottomRow {
+    display: flex;
+}
+
+#topRow {
+    gap: 100px;
 }

@@ -1,7 +1,10 @@
 * {
     box-sizing: border-box;
-    background-color: var(--background);
     font-family: "Instrument Sans", sans-serif;
+}
+
+body {
+    background-color: var(--background);
 }
 
 @font-face {
@@ -80,7 +83,10 @@
 
 .gray-rectangle {
     min-width: 400px;
+    min-height: 400px;
     padding: 100px;
     color: var(--lightgray);
     background-color: var(--bluegray);
+    border-radius: 5px;
 }
+
