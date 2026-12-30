@@ -67,7 +67,7 @@ body {
 .subtitle {
     color: var(--lightgray);
     margin: 0;
-    margin-bottom: 20px;
+    margin-bottom: 5px;
     font-size: 19px;
 }
 
@@ -89,3 +89,47 @@ body {
     border-radius: 5px;
 }
 
+.footer {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 100px;
+}
+
+.footer-logo {
+    flex: 2;
+    display: flex;
+    align-items: center;
+    margin-left: 50px;
+    margin-bottom: 40px;
+    margin-top: -10px;
+
+}
+
+.footer-nav, .footer-connect {
+    display: flex;
+    flex-direction: column;
+    color: var(--lightgray);
+    margin-left: 10px;
+}
+
+.footer-nav {
+    margin-right: 250px;
+}
+
+.footer-connect {
+    margin-right: 280px;
+}
+
+.vertical-divider {
+    border-left: 3px solid var(--lightgray);
+    height: 100px;
+    margin-top: 5px;
+}
+
+.footer-sub {
+    color: var(--offwhite);
+}
+
+.footer-logo-img {
+    height: 80px;
+}

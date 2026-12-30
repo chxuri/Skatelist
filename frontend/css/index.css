@@ -28,9 +28,15 @@
     display: flex;
     flex-direction: column;
     justify-content: center;
+    align-items: center;
     width: 40vw;
     gap: 15px;
     justify-content: flex-start;
+}
+
+.right > .gray-block
+{
+    width: 100%;
 }
 
 
@@ -39,6 +45,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
+    font-size: 19px;
 }
 
 #featureSection {
@@ -69,6 +76,7 @@
     min-width: 0;
     max-width: 400px;
     height: 400px;
+    width: 100%;
 }
 
 .featurePair {
@@ -76,7 +84,8 @@
     max-height: 400px;
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    /* justify-content: center; */
+    align-items: center;
     text-align: center;
     gap: 10px;
     flex: 1;
@@ -85,7 +94,6 @@
 
 
 #skaterHighlight {
-    width: 90vw;
     margin-top: 250px;
     display: flex;
     flex-direction: column;
@@ -121,4 +129,6 @@
     flex: 1 1 320px;
 
 }
+
+
 
