@@ -91,7 +91,6 @@ body {
 }
 
 .gray-rectangle {
-    /* padding: 100px; */
     color: var(--lightgray);
     background-color: var(--bluegray);
     border-radius: 5px;
@@ -148,8 +147,18 @@ body {
 }
 
 .footer-link {
+    display: inline-block;
     margin-bottom: 10px;
+    text-decoration: none;
+    color: var(--lightgray);
+
 }
+
+
+.footer-link:hover {
+    
+}
+
 
 .footer-phrase {
     margin-top: 10px;
@@ -190,7 +199,11 @@ body {
     height: 50px;
     border-radius: 5px;
     width: 90vw;
+    font-size: 17px;
+    padding: 10px;
+    color: var(--offwhite);
 }
+
 
 .submit-button {
     background-color: var(--cyanbutton);
@@ -198,4 +211,13 @@ body {
     color: black;
     height: 50px;
     border-radius: 5px;
+    font-size: 17px;
+    cursor: pointer;
+    width: 150px;
+}
+
+.icon {
+    height: 40px;
+    margin-bottom: -13px;
+    margin-right: 8px;
 }
