@@ -182,3 +182,20 @@ body {
     font-size: 40px;
     color: var(--offwhite);
 }
+
+.search-input {
+    background-color: var(--bluegray);
+    border: none;
+    margin-right: 20px;
+    height: 50px;
+    border-radius: 5px;
+    width: 90vw;
+}
+
+.submit-button {
+    background-color: var(--cyanbutton);
+    padding: 8px 18px;
+    color: black;
+    height: 50px;
+    border-radius: 5px;
+}

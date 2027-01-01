@@ -1,0 +1,6 @@
+#content {
+    display: flex;
+    align-items: top;
+    height: 80vh;
+    justify-content: center;
+}
