@@ -76,6 +76,7 @@ body {
     margin: 0;
     margin-bottom: 10px;
     font-size: 19px;
+    line-height: 1.2;
 }
 
 
@@ -175,4 +176,9 @@ body {
 .selected {
     text-decoration: 2px underline var(--lightgray);
     text-underline-offset: 5px; 
+}
+
+.med-title {
+    font-size: 40px;
+    color: var(--offwhite);
 }
